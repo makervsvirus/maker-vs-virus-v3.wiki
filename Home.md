@@ -14,7 +14,7 @@ Current Task is to integrate new theme into existing live version. The new theme
 ## System overview
 * wordpress
 * mariadb 
-* reverse proxy?
+* reverse proxy -> traefik uses acme for letsencrypt
 
 ## components
 * wordpress plugin
@@ -25,12 +25,13 @@ Current Task is to integrate new theme into existing live version. The new theme
 
 # Infrastructure
 ## Server
-Linux Server? owned by Harmoniemand
+* Linux Server
+** rent at netcup by @Simso / Hammertime Kassel
 ### staging environment
-http://test.makervsvirus.org
+https://test.makervsvirus.org
 ...
 ### Live Environment
-http://www.makervsvirus.org
+https://www.makervsvirus.org
 ...
 
 ## Deployment
