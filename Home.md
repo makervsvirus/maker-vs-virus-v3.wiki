@@ -15,6 +15,7 @@ Current Task is to integrate new theme into existing live version. The new theme
 * wordpress
 * mariadb 
 * reverse proxy -> traefik uses acme for letsencrypt
+* cloudflare for caching and ddos-prevention
 
 ## components
 * wordpress plugin
