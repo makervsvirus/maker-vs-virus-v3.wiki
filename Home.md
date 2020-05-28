@@ -1,5 +1,6 @@
 Current Task is to integrate new theme into existing live version. The new theme will use short codes to make it easier for editors to manage content without modifying source code. It also includes design updates drafted in sketch cloud: https://www.sketch.com/s/7762b3fe-3525-40bf-a4fc-1a390097afcd/a/qZP17n#Inspector
 
+# Architecture
 ## Techstack
 1. wordpress
 1. php
@@ -9,6 +10,18 @@ Current Task is to integrate new theme into existing live version. The new theme
 1. html
 1. bash
 1. ...
+
+## System overview
+* wordpress
+* mariadb 
+* reverse proxy?
+
+## components
+* wordpress plugin
+** mainly responsible for the map app?
+** provides two new page types 
+* wordpress theme
+** design/layout of website
 
 # Infrastructure
 ## Server
